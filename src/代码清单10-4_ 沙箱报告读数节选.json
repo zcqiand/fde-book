@@ -1,0 +1,12 @@
+"escape_total": 8,
+"escape_blocked": 8,
+"block_rate": 1.0,
+"controls_total": 2,
+"controls_passed": 2,
+"container_deployment": {
+  "available_in_dev": false,
+  "deployment_ready": true,
+  "artifacts_present": true,
+  "image": "fde-agent-sandbox:py311",
+  "note": "开发机无 Docker/podman/WSL，容器隔离仅部署版提供；部署版由 deploy/ Dockerfile 与 docker-compose.yml 构建启动"
+}

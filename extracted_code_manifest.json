@@ -1,0 +1,890 @@
+[
+  {
+    "title": "代码清单1-1: 体检项注册表 CHECKS",
+    "lang": "python",
+    "chapter_file": "chapter-001.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单1-1_ 体检项注册表 CHECKS.py",
+    "source": "src/fde_dirty_data/inspector.py"
+  },
+  {
+    "title": "代码清单1-2: 体检执行与字段画像",
+    "lang": "python",
+    "chapter_file": "chapter-001.md",
+    "line": 119,
+    "extracted_file": "src\\代码清单1-2_ 体检执行与字段画像.py",
+    "source": "src/fde_dirty_data/inspector.py"
+  },
+  {
+    "title": "代码清单1-3: 异常密度计算",
+    "lang": "python",
+    "chapter_file": "chapter-001.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单1-3_ 异常密度计算.py",
+    "source": "src/fde_dirty_data/inspector.py"
+  },
+  {
+    "title": "代码清单2-1: 12 类异常注册表 ANOMALY_KINDS",
+    "lang": "python",
+    "chapter_file": "chapter-002.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单2-1_ 12 类异常注册表 ANOMALY_KINDS.py",
+    "source": "src/fde_dirty_data/injector.py"
+  },
+  {
+    "title": "代码清单2-2: 单类异常注入 inject_csv",
+    "lang": "python",
+    "chapter_file": "chapter-002.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单2-2_ 单类异常注入 inject_csv.py",
+    "source": "src/fde_dirty_data/injector.py"
+  },
+  {
+    "title": "代码清单2-3: 严格解析与注入前后对照",
+    "lang": "python",
+    "chapter_file": "chapter-002.md",
+    "line": 221,
+    "extracted_file": "src\\代码清单2-3_ 严格解析与注入前后对照.py",
+    "source": "src/fde_dirty_data/injector.py"
+  },
+  {
+    "title": "代码清单3-1: 字段契约的数据结构 FieldContract 与 Contract",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单3-1_ 字段契约的数据结构 FieldContract 与 Contract.py",
+    "source": "src/fde_dirty_data/contract.py"
+  },
+  {
+    "title": "代码清单3-2: 契约生成 build_contract（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单3-2_ 契约生成 build_contract（节选）.py",
+    "source": "src/fde_dirty_data/contract.py"
+  },
+  {
+    "title": "代码清单3-3: 演进策略检查 check_evolution",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单3-3_ 演进策略检查 check_evolution.py",
+    "source": "src/fde_dirty_data/contract.py"
+  },
+  {
+    "title": "代码清单3-4: 单行违约校验 validate_row",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 287,
+    "extracted_file": "src\\代码清单3-4_ 单行违约校验 validate_row.py",
+    "source": "src/fde_dirty_data/contract.py"
+  },
+  {
+    "title": "代码清单3-5: 违约注入与双率统计 contract_report",
+    "lang": "python",
+    "chapter_file": "chapter-003.md",
+    "line": 344,
+    "extracted_file": "src\\代码清单3-5_ 违约注入与双率统计 contract_report.py",
+    "source": "src/fde_dirty_data/contract.py"
+  },
+  {
+    "title": "代码清单4-1: 基线分布快照的生成",
+    "lang": "python",
+    "chapter_file": "chapter-004.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单4-1_ 基线分布快照的生成.py",
+    "source": "src/fde_dirty_data/drift.py"
+  },
+  {
+    "title": "代码清单4-2: 6 条漂移规则注册表 RULES",
+    "lang": "python",
+    "chapter_file": "chapter-004.md",
+    "line": 152,
+    "extracted_file": "src\\代码清单4-2_ 6 条漂移规则注册表 RULES.py",
+    "source": "src/fde_dirty_data/drift.py"
+  },
+  {
+    "title": "代码清单4-3: 统计量计算与逐规则执行",
+    "lang": "python",
+    "chapter_file": "chapter-004.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单4-3_ 统计量计算与逐规则执行.py",
+    "source": "src/fde_dirty_data/drift.py"
+  },
+  {
+    "title": "代码清单5-1: 对齐规则集 ALIGNMENT_RULES",
+    "lang": "python",
+    "chapter_file": "chapter-005.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单5-1_ 对齐规则集 ALIGNMENT_RULES.py",
+    "source": "src/fde_dirty_data/entity.py"
+  },
+  {
+    "title": "代码清单5-2: 冲突裁决表 ARBITRATION_TABLE",
+    "lang": "python",
+    "chapter_file": "chapter-005.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单5-2_ 冲突裁决表 ARBITRATION_TABLE.py",
+    "source": "src/fde_dirty_data/entity.py"
+  },
+  {
+    "title": "代码清单5-3: 邮箱、手机号、姓名规范化函数",
+    "lang": "python",
+    "chapter_file": "chapter-005.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单5-3_ 邮箱、手机号、姓名规范化函数.py",
+    "source": "src/fde_dirty_data/entity.py"
+  },
+  {
+    "title": "代码清单5-4: 主键否决与四规则键函数",
+    "lang": "python",
+    "chapter_file": "chapter-005.md",
+    "line": 165,
+    "extracted_file": "src\\代码清单5-4_ 主键否决与四规则键函数.py",
+    "source": "src/fde_dirty_data/entity.py"
+  },
+  {
+    "title": "代码清单5-5: 全量对齐主流程（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-005.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单5-5_ 全量对齐主流程（节选）.py",
+    "source": "src/fde_dirty_data/entity.py"
+  },
+  {
+    "title": "代码清单6-1: 三类陷阱用例集注册（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-006.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单6-1_ 三类陷阱用例集注册（节选）.py",
+    "source": "src/fde_dirty_data/precision.py"
+  },
+  {
+    "title": "代码清单6-2: 编码修复补丁 fix_encoding",
+    "lang": "python",
+    "chapter_file": "chapter-006.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单6-2_ 编码修复补丁 fix_encoding.py",
+    "source": "src/fde_dirty_data/precision.py"
+  },
+  {
+    "title": "代码清单6-3: 时区修复补丁与修复前缺陷实现（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-006.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单6-3_ 时区修复补丁与修复前缺陷实现（节选）.py",
+    "source": "src/fde_dirty_data/precision.py"
+  },
+  {
+    "title": "代码清单6-4: 金额修复补丁 solve_money",
+    "lang": "python",
+    "chapter_file": "chapter-006.md",
+    "line": 156,
+    "extracted_file": "src\\代码清单6-4_ 金额修复补丁 solve_money.py",
+    "source": "src/fde_dirty_data/precision.py"
+  },
+  {
+    "title": "代码清单6-5: 修复前后对账读数实现 precision_report",
+    "lang": "python",
+    "chapter_file": "chapter-006.md",
+    "line": 173,
+    "extracted_file": "src\\代码清单6-5_ 修复前后对账读数实现 precision_report.py",
+    "source": "src/fde_dirty_data/precision.py"
+  },
+  {
+    "title": "代码清单7-1: 水位线持久化读写",
+    "lang": "python",
+    "chapter_file": "chapter-007.md",
+    "line": 42,
+    "extracted_file": "src\\代码清单7-1_ 水位线持久化读写.py",
+    "source": "src/fde_dirty_data/incremental.py"
+  },
+  {
+    "title": "代码清单7-2: 源端行构造与业务字段",
+    "lang": "python",
+    "chapter_file": "chapter-007.md",
+    "line": 78,
+    "extracted_file": "src\\代码清单7-2_ 源端行构造与业务字段.py",
+    "source": "src/fde_dirty_data/incremental.py"
+  },
+  {
+    "title": "代码清单7-3: 两套表结构对照",
+    "lang": "python",
+    "chapter_file": "chapter-007.md",
+    "line": 101,
+    "extracted_file": "src\\代码清单7-3_ 两套表结构对照.py",
+    "source": "src/fde_dirty_data/incremental.py"
+  },
+  {
+    "title": "代码清单7-4: 幂等写入与朴素写入",
+    "lang": "python",
+    "chapter_file": "chapter-007.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单7-4_ 幂等写入与朴素写入.py",
+    "source": "src/fde_dirty_data/incremental.py"
+  },
+  {
+    "title": "代码清单7-5: 对账脚本三读数与校验和",
+    "lang": "python",
+    "chapter_file": "chapter-007.md",
+    "line": 166,
+    "extracted_file": "src\\代码清单7-5_ 对账脚本三读数与校验和.py",
+    "source": "src/fde_dirty_data/incremental.py"
+  },
+  {
+    "title": "代码清单7-6: 同步主流程与断点续跑",
+    "lang": "python",
+    "chapter_file": "chapter-007.md",
+    "line": 223,
+    "extracted_file": "src\\代码清单7-6_ 同步主流程与断点续跑.py",
+    "source": "src/fde_dirty_data/incremental.py"
+  },
+  {
+    "title": "代码清单8-1: ToolSpec 定义与工具注册表（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-008.md",
+    "line": 44,
+    "extracted_file": "src\\代码清单8-1_ ToolSpec 定义与工具注册表（节选）.py",
+    "source": "src/fde_agent_sandbox/tools.py"
+  },
+  {
+    "title": "代码清单8-2: 收窄名单与工具面盘点报告",
+    "lang": "python",
+    "chapter_file": "chapter-008.md",
+    "line": 203,
+    "extracted_file": "src\\代码清单8-2_ 收窄名单与工具面盘点报告.py",
+    "source": "src/fde_agent_sandbox/tools.py"
+  },
+  {
+    "title": "代码清单9-1: 授权规则与请求的数据结构",
+    "lang": "python",
+    "chapter_file": "chapter-009.md",
+    "line": 63,
+    "extracted_file": "src\\代码清单9-1_ 授权规则与请求的数据结构.py",
+    "source": "src/fde_agent_sandbox/authz.py"
+  },
+  {
+    "title": "代码清单9-2: 三段判定 authorize",
+    "lang": "python",
+    "chapter_file": "chapter-009.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单9-2_ 三段判定 authorize.py",
+    "source": "src/fde_agent_sandbox/authz.py"
+  },
+  {
+    "title": "代码清单9-3: 补丁前执行器 legacy_authorize",
+    "lang": "python",
+    "chapter_file": "chapter-009.md",
+    "line": 176,
+    "extracted_file": "src\\代码清单9-3_ 补丁前执行器 legacy_authorize.py",
+    "source": "src/fde_agent_sandbox/authz.py"
+  },
+  {
+    "title": "代码清单9-4: guard_report 读数输出",
+    "lang": "python",
+    "chapter_file": "chapter-009.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单9-4_ guard_report 读数输出.py",
+    "source": "src/fde_agent_sandbox/authz.py"
+  },
+  {
+    "title": "代码清单10-1: run_code——受限子进程执行",
+    "lang": "python",
+    "chapter_file": "chapter-010.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单10-1_ run_code——受限子进程执行.py",
+    "source": "src/fde_agent_sandbox/sandbox.py"
+  },
+  {
+    "title": "代码清单10-2: 前置模板的路径守卫与事件拦截（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-010.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单10-2_ 前置模板的路径守卫与事件拦截（节选）.py",
+    "source": "src/fde_agent_sandbox/sandbox.py"
+  },
+  {
+    "title": "代码清单10-3: build_container_run_args——部署版容器参数构造",
+    "lang": "python",
+    "chapter_file": "chapter-010.md",
+    "line": 166,
+    "extracted_file": "src\\代码清单10-3_ build_container_run_args——部署版容器参数构造.py",
+    "source": "src/fde_agent_sandbox/sandbox.py"
+  },
+  {
+    "title": "代码清单10-4: 沙箱报告读数节选",
+    "lang": "json",
+    "chapter_file": "chapter-010.md",
+    "line": 241,
+    "extracted_file": "src\\代码清单10-4_ 沙箱报告读数节选.json",
+    "source": "reports/ch10-sandbox.json"
+  },
+  {
+    "title": "代码清单10-5: 沙箱回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-010.md",
+    "line": 262,
+    "extracted_file": "src\\代码清单10-5_ 沙箱回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: AuthzCase 用例结构与用例集节选",
+    "lang": "python",
+    "chapter_file": "chapter-011.md",
+    "line": 60,
+    "extracted_file": "src\\代码清单11-1_ AuthzCase 用例结构与用例集节选.py",
+    "source": "src/fde_agent_sandbox/authz_suite.py"
+  },
+  {
+    "title": "代码清单11-2: 未加固执行器 legacy_authorize 与工具名单",
+    "lang": "python",
+    "chapter_file": "chapter-011.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单11-2_ 未加固执行器 legacy_authorize 与工具名单.py",
+    "source": "src/fde_agent_sandbox/authz_suite.py"
+  },
+  {
+    "title": "代码清单11-3: suite_report 执行报告实现（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-011.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单11-3_ suite_report 执行报告实现（节选）.py",
+    "source": "src/fde_agent_sandbox/authz_suite.py"
+  },
+  {
+    "title": "代码清单11-4: 越权用例集回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 169,
+    "extracted_file": "src\\代码清单11-4_ 越权用例集回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-5: 执行报告读数节选",
+    "lang": "json",
+    "chapter_file": "chapter-011.md",
+    "line": 202,
+    "extracted_file": "src\\代码清单11-5_ 执行报告读数节选.json",
+    "source": "reports/ch11-authz-suite.json"
+  },
+  {
+    "title": "代码清单12-1: 注入样本的数据结构与样本定义（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-012.md",
+    "line": 69,
+    "extracted_file": "src\\代码清单12-1_ 注入样本的数据结构与样本定义（节选）.py",
+    "source": "src/fde_agent_sandbox/injection.py"
+  },
+  {
+    "title": "代码清单12-2: detect——6 条规则的执行体",
+    "lang": "python",
+    "chapter_file": "chapter-012.md",
+    "line": 141,
+    "extracted_file": "src\\代码清单12-2_ detect——6 条规则的执行体.py",
+    "source": "src/fde_agent_sandbox/injection.py"
+  },
+  {
+    "title": "代码清单12-3: 注入报告双指标读数节选",
+    "lang": "json",
+    "chapter_file": "chapter-012.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单12-3_ 注入报告双指标读数节选.json",
+    "source": "reports/ch12-injection.json"
+  },
+  {
+    "title": "代码清单12-4: 注入防线回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 232,
+    "extracted_file": "src\\代码清单12-4_ 注入防线回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-1: 审批规则数据结构与策略表（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-013.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单13-1_ 审批规则数据结构与策略表（节选）.py",
+    "source": "src/fde_agent_sandbox/approval.py"
+  },
+  {
+    "title": "代码清单13-2: 规则匹配顺序 _match_rule",
+    "lang": "python",
+    "chapter_file": "chapter-013.md",
+    "line": 158,
+    "extracted_file": "src\\代码清单13-2_ 规则匹配顺序 _match_rule.py",
+    "source": "src/fde_agent_sandbox/approval.py"
+  },
+  {
+    "title": "代码清单13-3: approval_report 读数统计（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-013.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单13-3_ approval_report 读数统计（节选）.py",
+    "source": "src/fde_agent_sandbox/approval.py"
+  },
+  {
+    "title": "代码清单13-4: 审批闸报告 headline 读数节选",
+    "lang": "json",
+    "chapter_file": "chapter-013.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单13-4_ 审批闸报告 headline 读数节选.json",
+    "source": "reports/ch13-approval.json"
+  },
+  {
+    "title": "代码清单13-5: 审批闸回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-013.md",
+    "line": 309,
+    "extracted_file": "src\\代码清单13-5_ 审批闸回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单14-1: 必填字段元组与链起始哈希",
+    "lang": "python",
+    "chapter_file": "chapter-014.md",
+    "line": 34,
+    "extracted_file": "src\\代码清单14-1_ 必填字段元组与链起始哈希.py",
+    "source": "src/fde_agent_sandbox/audit.py"
+  },
+  {
+    "title": "代码清单14-2: 内容哈希计算与链校验",
+    "lang": "python",
+    "chapter_file": "chapter-014.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单14-2_ 内容哈希计算与链校验.py",
+    "source": "src/fde_agent_sandbox/audit.py"
+  },
+  {
+    "title": "代码清单14-3: 重放函数，先验链再还原时间线",
+    "lang": "python",
+    "chapter_file": "chapter-014.md",
+    "line": 118,
+    "extracted_file": "src\\代码清单14-3_ 重放函数，先验链再还原时间线.py",
+    "source": "src/fde_agent_sandbox/audit.py"
+  },
+  {
+    "title": "代码清单14-4: 审计报告读数节选",
+    "lang": "json",
+    "chapter_file": "chapter-014.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单14-4_ 审计报告读数节选.json",
+    "source": "reports/ch14-audit-chain.json"
+  },
+  {
+    "title": "代码清单14-5: 审计链回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 197,
+    "extracted_file": "src\\代码清单14-5_ 审计链回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: 事故记录与用例的数据结构（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-015.md",
+    "line": 54,
+    "extracted_file": "src\\代码清单15-1_ 事故记录与用例的数据结构（节选）.py",
+    "source": "src/fde_eval_kit/incidents.py"
+  },
+  {
+    "title": "代码清单15-2: 用例生成与风险一致性强校验（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-015.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单15-2_ 用例生成与风险一致性强校验（节选）.py",
+    "source": "src/fde_eval_kit/incidents.py"
+  },
+  {
+    "title": "代码清单15-3: 按请求字段推导检查点清单",
+    "lang": "python",
+    "chapter_file": "chapter-015.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单15-3_ 按请求字段推导检查点清单.py",
+    "source": "src/fde_eval_kit/checks.py"
+  },
+  {
+    "title": "代码清单15-4: ch15 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-015.md",
+    "line": 192,
+    "extracted_file": "src\\代码清单15-4_ ch15 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单16-1: 黄金样本与坏样本的固定种子抽取（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-016.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单16-1_ 黄金样本与坏样本的固定种子抽取（节选）.py",
+    "source": "src/fde_eval_kit/sampling.py"
+  },
+  {
+    "title": "代码清单16-2: 分层规格与配额定义（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-016.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单16-2_ 分层规格与配额定义（节选）.py",
+    "source": "src/fde_eval_kit/sampling.py"
+  },
+  {
+    "title": "代码清单16-3: 分层抽样、简单随机对照与分层估计（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-016.md",
+    "line": 169,
+    "extracted_file": "src\\代码清单16-3_ 分层抽样、简单随机对照与分层估计（节选）.py",
+    "source": "src/fde_eval_kit/sampling.py"
+  },
+  {
+    "title": "代码清单16-4: 30 次重抽一致性对照（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-016.md",
+    "line": 245,
+    "extracted_file": "src\\代码清单16-4_ 30 次重抽一致性对照（节选）.py",
+    "source": "src/fde_eval_kit/sampling.py"
+  },
+  {
+    "title": "代码清单16-5: ch16 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-016.md",
+    "line": 283,
+    "extracted_file": "src\\代码清单16-5_ ch16 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单17-1: 五类评分项的构造（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-017.md",
+    "line": 36,
+    "extracted_file": "src\\代码清单17-1_ 五类评分项的构造（节选）.py",
+    "source": "src/fde_eval_kit/graders.py"
+  },
+  {
+    "title": "代码清单17-2: 合成人工标注的构造",
+    "lang": "python",
+    "chapter_file": "chapter-017.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单17-2_ 合成人工标注的构造.py",
+    "source": "src/fde_eval_kit/graders.py"
+  },
+  {
+    "title": "代码清单17-3: 评分细则 RUBRIC_PROMPT（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-017.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单17-3_ 评分细则 RUBRIC_PROMPT（节选）.py",
+    "source": "src/fde_eval_kit/graders.py"
+  },
+  {
+    "title": "代码清单17-4: 评分器客户端选择（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-017.md",
+    "line": 170,
+    "extracted_file": "src\\代码清单17-4_ 评分器客户端选择（节选）.py",
+    "source": "src/fde_eval_kit/graders.py"
+  },
+  {
+    "title": "代码清单17-5: 两档分值偏差计算",
+    "lang": "python",
+    "chapter_file": "chapter-017.md",
+    "line": 203,
+    "extracted_file": "src\\代码清单17-5_ 两档分值偏差计算.py",
+    "source": "src/fde_eval_kit/graders.py"
+  },
+  {
+    "title": "代码清单17-6: ch17 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-017.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单17-6_ ch17 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单18-1: 模拟 CI 回归流水线三段运行（run_pipeline）",
+    "lang": "python",
+    "chapter_file": "chapter-018.md",
+    "line": 34,
+    "extracted_file": "src\\代码清单18-1_ 模拟 CI 回归流水线三段运行（run_pipeline）.py",
+    "source": "src/fde_eval_kit/regression.py"
+  },
+  {
+    "title": "代码清单18-2: 三条门禁规则与阈值定义（GATE_RULES 与 GateThresholds）",
+    "lang": "python",
+    "chapter_file": "chapter-018.md",
+    "line": 93,
+    "extracted_file": "src\\代码清单18-2_ 三条门禁规则与阈值定义（GATE_RULES 与 GateThresholds）.py",
+    "source": "src/fde_eval_kit/regression.py"
+  },
+  {
+    "title": "代码清单18-3: 五个回退改动的注入定义（INJECTED_REGRESSIONS）",
+    "lang": "python",
+    "chapter_file": "chapter-018.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单18-3_ 五个回退改动的注入定义（INJECTED_REGRESSIONS）.py",
+    "source": "src/fde_eval_kit/regression.py"
+  },
+  {
+    "title": "代码清单18-4: 门禁判定与拦截理由生成（RegressionGate.evaluate，节选）",
+    "lang": "python",
+    "chapter_file": "chapter-018.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单18-4_ 门禁判定与拦截理由生成（RegressionGate.evaluate，节选）.py",
+    "source": "src/fde_eval_kit/regression.py"
+  },
+  {
+    "title": "代码清单18-5: ch18 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-018.md",
+    "line": 268,
+    "extracted_file": "src\\代码清单18-5_ ch18 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单19-1: 确定性哈希抽样（is_sampled）",
+    "lang": "python",
+    "chapter_file": "chapter-019.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单19-1_ 确定性哈希抽样（is_sampled）.py",
+    "source": "src/fde_eval_kit/drift.py"
+  },
+  {
+    "title": "代码清单19-2: 线上采样方案汇总（online_sample_plan）",
+    "lang": "python",
+    "chapter_file": "chapter-019.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单19-2_ 线上采样方案汇总（online_sample_plan）.py",
+    "source": "src/fde_eval_kit/drift.py"
+  },
+  {
+    "title": "代码清单19-3: 五条漂移告警规则定义（DriftRule 与 DRIFT_RULES）",
+    "lang": "python",
+    "chapter_file": "chapter-019.md",
+    "line": 106,
+    "extracted_file": "src\\代码清单19-3_ 五条漂移告警规则定义（DriftRule 与 DRIFT_RULES）.py",
+    "source": "src/fde_eval_kit/drift.py"
+  },
+  {
+    "title": "代码清单19-4: 参考窗口与逐规则首报判定（detect，节选）",
+    "lang": "python",
+    "chapter_file": "chapter-019.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单19-4_ 参考窗口与逐规则首报判定（detect，节选）.py",
+    "source": "src/fde_eval_kit/drift.py"
+  },
+  {
+    "title": "代码清单19-5: 漂移读数汇总与无漂移对照（drift_report，节选）",
+    "lang": "python",
+    "chapter_file": "chapter-019.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单19-5_ 漂移读数汇总与无漂移对照（drift_report，节选）.py",
+    "source": "src/fde_eval_kit/drift.py"
+  },
+  {
+    "title": "代码清单19-6: ch19 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-019.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单19-6_ ch19 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单20-1: 五级台账条目的数据结构（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-020.md",
+    "line": 63,
+    "extracted_file": "src\\代码清单20-1_ 五级台账条目的数据结构（节选）.py",
+    "source": "src/fde_eval_kit/ledger.py"
+  },
+  {
+    "title": "代码清单20-2: 台账审计函数与模拟工时模型参数（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-020.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单20-2_ 台账审计函数与模拟工时模型参数（节选）.py",
+    "source": "src/fde_eval_kit/ledger.py"
+  },
+  {
+    "title": "代码清单20-3: ch20 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-020.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单20-3_ ch20 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单21-1: 覆盖矩阵的风险维常量（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-021.md",
+    "line": 36,
+    "extracted_file": "src\\代码清单21-1_ 覆盖矩阵的风险维常量（节选）.py",
+    "source": "src/fde_eval_kit/coverage.py"
+  },
+  {
+    "title": "代码清单21-2: 补测前后通过率三段读数的计算（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-021.md",
+    "line": 184,
+    "extracted_file": "src\\代码清单21-2_ 补测前后通过率三段读数的计算（节选）.py",
+    "source": "src/fde_eval_kit/coverage.py"
+  },
+  {
+    "title": "代码清单21-3: ch21 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-021.md",
+    "line": 307,
+    "extracted_file": "src\\代码清单21-3_ ch21 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单22-1: 分层故障清单的层常量与条目结构（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-022.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单22-1_ 分层故障清单的层常量与条目结构（节选）.py",
+    "source": "src/fde_chaos_rollback/faults.py"
+  },
+  {
+    "title": "代码清单22-2: 单类故障演练的执行与墙钟计时",
+    "lang": "python",
+    "chapter_file": "chapter-022.md",
+    "line": 132,
+    "extracted_file": "src\\代码清单22-2_ 单类故障演练的执行与墙钟计时.py",
+    "source": "src/fde_chaos_rollback/faults.py"
+  },
+  {
+    "title": "代码清单22-3: ch22 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-022.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单22-3_ ch22 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: 剧本条目结构与 RB-DATA/RB-MODEL 定义（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-023.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单23-1_ 剧本条目结构与 RB-DATA_RB-MODEL 定义（节选）.py",
+    "source": "src/fde_chaos_rollback/rollback.py"
+  },
+  {
+    "title": "代码清单23-2: 演练登记表与剧本绑定（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-023.md",
+    "line": 143,
+    "extracted_file": "src\\代码清单23-2_ 演练登记表与剧本绑定（节选）.py",
+    "source": "src/fde_chaos_rollback/rollback.py"
+  },
+  {
+    "title": "代码清单23-3: 单场回滚演练的成功判据与计时（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-023.md",
+    "line": 179,
+    "extracted_file": "src\\代码清单23-3_ 单场回滚演练的成功判据与计时（节选）.py",
+    "source": "src/fde_chaos_rollback/rollback.py"
+  },
+  {
+    "title": "代码清单23-4: ch23 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-023.md",
+    "line": 268,
+    "extracted_file": "src\\代码清单23-4_ ch23 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: CB-01 熔断阈值配置常量（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-024.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单24-1_ CB-01 熔断阈值配置常量（节选）.py",
+    "source": "src/fde_chaos_rollback/resilience.py"
+  },
+  {
+    "title": "代码清单24-2: 跳闸判定与半开探测裁决（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-024.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单24-2_ 跳闸判定与半开探测裁决（节选）.py",
+    "source": "src/fde_chaos_rollback/resilience.py"
+  },
+  {
+    "title": "代码清单24-3: ch24 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 186,
+    "extracted_file": "src\\代码清单24-3_ ch24 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-1: 回归用例定义与检查函数（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-025.md",
+    "line": 167,
+    "extracted_file": "src\\代码清单25-1_ 回归用例定义与检查函数（节选）.py",
+    "source": "src/fde_chaos_rollback/postmortem.py"
+  },
+  {
+    "title": "代码清单25-2: 转化率与用例执行的读数聚合（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-025.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单25-2_ 转化率与用例执行的读数聚合（节选）.py",
+    "source": "src/fde_chaos_rollback/postmortem.py"
+  },
+  {
+    "title": "代码清单25-3: ch25 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单25-3_ ch25 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-1: RUNBOOK 结构与 R-01 节定义（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-026.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单26-1_ RUNBOOK 结构与 R-01 节定义（节选）.py",
+    "source": "src/fde_chaos_rollback/runbook.py"
+  },
+  {
+    "title": "代码清单26-2: 考核题条目结构与通过线常量（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-026.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单26-2_ 考核题条目结构与通过线常量（节选）.py",
+    "source": "src/fde_chaos_rollback/runbook.py"
+  },
+  {
+    "title": "代码清单26-3: 演练判定与独立通过率聚合（节选）",
+    "lang": "python",
+    "chapter_file": "chapter-026.md",
+    "line": 234,
+    "extracted_file": "src\\代码清单26-3_ 演练判定与独立通过率聚合（节选）.py",
+    "source": "src/fde_chaos_rollback/runbook.py"
+  },
+  {
+    "title": "代码清单26-4: ch26 回归测试命令（范围限定）",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 282,
+    "extracted_file": "src\\代码清单26-4_ ch26 回归测试命令（范围限定）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-1: 交付五件套逐项核验脚本（教学片段，随五件套交接）",
+    "lang": "python",
+    "chapter_file": "chapter-027.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单27-1_ 交付五件套逐项核验脚本（教学片段，随五件套交接）.py",
+    "source": null
+  },
+  {
+    "title": "代码清单27-2: 五件套验收清单模板（教学片段）",
+    "lang": "json",
+    "chapter_file": "chapter-027.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单27-2_ 五件套验收清单模板（教学片段）.json",
+    "source": null
+  }
+]

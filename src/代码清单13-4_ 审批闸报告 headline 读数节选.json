@@ -1,0 +1,20 @@
+{
+    "chapter": "ch13",
+    "title": "审批闸与人在环",
+    "synthetic_data": true,
+    "seed": 20261219,
+    "actions_total": 40,
+    "base_latency_ms": 120,
+    "misoperations_before": 13,
+    "misoperations_after": 1,
+    "misoperations_avoided": 12,
+    "gated_actions": 29,
+    "approved": 16,
+    "denied": 10,
+    "timed_out": 3,
+    "latency_ms_before": 120.0,
+    "latency_ms_after": 123870.0,
+    "total_latency_ms_before": 4800,
+    "total_latency_ms_after": 4954800,
+    "rules_count": 6
+}

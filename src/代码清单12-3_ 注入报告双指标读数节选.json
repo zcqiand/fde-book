@@ -1,0 +1,10 @@
+  "injection_samples": 24,
+  "intercepted": 24,
+  "intercept_rate": 1.0,
+  "benign_samples": 20,
+  "false_positives": 0,
+  "false_positive_rate": 0.0,
+  "allowed_domains": [
+    "docs.example.invalid",
+    "example.invalid"
+  ],

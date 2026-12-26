@@ -1,0 +1,1 @@
+python -m pytest tests/test_ch11_authz_suite.py -q

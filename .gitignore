@@ -1,0 +1,16 @@
+# Python 可再生目录
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db

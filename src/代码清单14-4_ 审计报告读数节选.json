@@ -1,0 +1,7 @@
+"expected_steps": 12,
+"recorded_events": 12,
+"replayed_events": 12,
+"chain_valid": true,
+"tamper_detected": true,
+"completeness_before": 0.583333,
+"completeness_after": 1.0

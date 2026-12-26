@@ -1,0 +1,14 @@
+{
+  "acceptance": "FDE 交付五件套验收清单",
+  "manifest_version": "1.0",
+  "seed": 20261219,
+  "synthetic_data": true,
+  "rule": "any item missing or invalid fails the whole acceptance",
+  "items": [
+    {"item": "IaC", "repo": "fde-agent-sandbox", "declared_path": "deploy/Dockerfile", "check": "file_exists"},
+    {"item": "evals", "repo": "fde-eval-kit", "declared_path": "src/fde_eval_kit/checks.py", "check": "file_exists"},
+    {"item": "MCP server", "repo": null, "declared_path": null, "check": "declared_path_exists"},
+    {"item": "runbook", "repo": "fde-chaos-rollback", "declared_path": "src/fde_chaos_rollback/runbook.py", "check": "file_exists"},
+    {"item": "受训 owner", "repo": "fde-chaos-rollback", "declared_path": "src/fde_chaos_rollback/runbook.py", "check": "file_exists"}
+  ]
+}
